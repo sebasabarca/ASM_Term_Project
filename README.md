@@ -3,6 +3,12 @@
 A small x86-64 Linux program in NASM assembly. It reads a single digit `n`
 from standard input and prints the n-th Fibonacci number to standard output.
 
+## Collaborators
+
+- **Sebastian Abarca**
+- **Bill Hodges**
+- **Juke Surry**
+
 ## Run it online
 
 This program was written and tested using an online assembly playground called
